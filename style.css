@@ -1,0 +1,749 @@
+@font-face {
+    font-family: rejouice-light;
+    src: url(./SuisseIntl-Light.ttf);
+}
+
+@font-face {
+    font-family: rejouice-regular;
+    src: url(./SuisseIntl-.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+    /* background-color: #000; */
+}
+
+#main {
+    min-height: 100vh;
+    background-color: #000;
+    font-family: rejouice-light;
+    color: white;
+    position: relative;
+}
+
+#page1 {
+    height: 70vh;
+    width: 100%;
+    position: relative;
+    background-color: transparent;
+}
+
+#page1 nav {
+    color: white;
+    height: 12vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2.5vw;
+}
+
+#page1 nav h4 {
+    font-size: 0.9vw;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+}
+
+#page1 nav #nav2 {
+    display: flex;
+    gap: 0.4vw;
+    margin-left: 12vw;
+}
+
+#page1 nav #nav3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5vw;
+}
+
+#page1 nav #nav3 span {
+    font-size: 1vw;
+    font-weight: 600;
+}
+
+#page1 svg {
+    padding: 0.4vw 2.9vw;
+}
+
+#page2 {
+    height: 120vh;
+    width: 100%;
+    background-color: #000;
+}
+
+#page2 #section1 {
+    height: 20vh;
+    width: 100%;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    padding: 0 3vw;
+}
+
+#page2 #section1 div {
+    display: flex;
+    gap: 4.7vw;
+}
+
+#page2 #section1 svg {
+    margin-bottom: 2vw;
+}
+
+#page2 #section1 div h4 {
+    font-size: 1vw;
+    margin-bottom: 2vw;
+    font-weight: 100;
+    line-height: 1.1;
+}
+
+#page2 #video-content {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    cursor: pointer;
+}
+
+#page2 #video-content video {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+#page2 #video-content h3 {
+    position: absolute;
+    font-size: 4vw;
+    font-weight: 100;
+    letter-spacing: -0.15vw;
+}
+
+#page2 #video-content #content svg {
+    height: 1.3vw;
+    width: 1.3vw;
+}
+
+#page2 #video-content #content {
+    height: 3vw;
+    width: 10vw;
+    margin-left: 1vw;
+    margin-top: 1.2vw;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 10;
+}
+
+#page2 #video-content #content h3 {
+    letter-spacing: 0.01vw;
+    font-size: 1.3vw;
+    font-weight: 500;
+}
+
+#page3 {
+    height: 117vh;
+    width: 100%;
+    padding: 5vw 2.5vw;
+    background-color: #000;
+}
+
+#page3 #text1 h3 {
+    font-size: 4.3vw;
+    font-weight: 100;
+    line-height: 1;
+    letter-spacing: -0.1vw;
+    overflow: hidden;
+}
+
+#page3 #text1 {
+    padding-bottom: 3vw;
+}
+
+#page3 span {
+    display: inline-block;
+}
+
+#page3 #text1 h3 .firstspan {
+    margin-left: 15vw;
+}
+
+#page3 svg {
+    background-color: rgba(255, 255, 255, 0.268);
+    height: 1px;
+}
+
+#page3 #text2 h4 {
+    font-size: 1.3vw;
+    font-weight: 100;
+}
+
+#page3 #text2 h4:nth-last-child(1) {
+    padding: 2vw 0;
+}
+
+#page3 #text2 h4 p {
+    overflow: hidden;
+}
+
+#page3 #text2 {
+    display: flex;
+    justify-content: space-between;
+    padding: 1vw 0;
+}
+
+#page3 #text2 .para-container {
+    height: 15vw;
+    width: 20vw;
+    font-size: 1.2vw;
+    font-weight: 500;
+    margin-right: 26.8vw;
+}
+
+#page3 #text2 .para-container .p1 {
+    margin-bottom: 1.5vw;
+}
+
+#page3 #text2 .para-container .p2 {
+    margin-bottom: 1.5vw;
+}
+
+#page3 #text2 .para-container p {
+    overflow: hidden;
+}
+
+#page3 #text2 .para-container .p2 p {
+    overflow: hidden;
+}
+
+#page3 #text2 .para-container h4 span {
+    margin-left: 0.4vw;
+}
+
+#page4 {
+    height: 135vh;
+    width: 100%;
+    margin-top: 5vw;
+    padding: 0vw 2.5vw;
+    position: relative;
+    margin-bottom: 1.5vw;
+    background-color: #000;
+}
+
+#page4 #page4-text {
+    height: 5vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#page4 #page4-text h4 {
+    font-size: 1.3vw;
+    font-weight: 100;
+}
+
+#page4 #page4-text h4 span {
+    margin-left: 0.3vw;
+}
+
+#page4 #page4-image {
+    height: 130vh;
+    width: 100%;
+    position: relative;
+    background-image: url('./rejouice-car.avif');
+    background-size: cover;
+    background-position: center;
+    z-index: 9;
+}
+
+#page4 #page4-image #page4-transparent {
+    height: 100%;
+    width: 100%;
+    background-color: transparent;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+#page4 #video-container {
+    height: 30vw;
+    width: 20vw;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 10;
+}
+
+#page4 #video-container video {
+    height: 30vw;
+    width: 20vw;
+    object-fit: cover;
+}
+
+#page4 #page4-image .img2 {
+    height: 8vh;
+    width: 8vw;
+    position: absolute;
+    z-index: 10;
+    left: 45.8%;
+    top: 86%;
+    z-index: 9;
+}
+
+#page5 {
+    height: 120vh;
+    width: 100%;
+    display: flex;
+    gap: 1.3vw;
+    padding: 0vw 2.5vw;
+    margin-bottom: 13vw;
+    background-color: #000;
+}
+
+#page5 #page5-img1 {
+    height: 100%;
+    width: 50%;
+    position: relative;
+}
+
+#page5 #page5-img1 .page5-img1-img1 {
+    height: 100%;
+    width: 100%;
+}
+
+#page5 #page5-img2 {
+    height: 100%;
+    width: 50%;
+    position: relative;
+}
+
+#page5 #page5-img2 .page5-img2-img1 {
+    height: 100%;
+    width: 100%;
+}
+
+#page5 #page5-img1 video {
+    height: 30vw;
+    width: 20vw;
+    object-fit: cover;
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    opacity: 0;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 10;
+}
+
+#page5 #page5-img2 video {
+    height: 30vw;
+    width: 20vw;
+    object-fit: cover;
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    opacity: 0;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 10;
+}
+
+#page5 #page5-img1 .page5-img1-img2 {
+    height: 5vh;
+    width: 5vw;
+    position: absolute;
+    left: 44.5%;
+    top: 85%;
+}
+
+#page5 #page5-img2 .page5-img2-img2 {
+    height: 9vh;
+    width: 9vw;
+    position: absolute;
+    left: 40%;
+    top: 84%;
+}
+
+#page6 {
+    height: 70vh;
+    width: 100%;
+    background-color: #fff;
+    padding: 0vw 2.5vw;
+}
+
+#page6 #page6-img {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#page6 #page6-img img {
+    height: 8vh;
+    width: 8vw;
+}
+
+#page6 svg {
+    background-color: rgba(0, 0, 0, 0.296);
+    height: 1.5px;
+}
+#page6 #page6-cont {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 5vh;
+    color: black;
+    /* margin-bottom: 10vw; */
+}
+
+#page7 {
+    height: 100vh;
+    width: 100%;
+    background-color: white;
+    padding-top: 10vw;
+}
+#swiperdiv{
+    height: 90vh;
+    width: 100%;
+    position: relative;
+    cursor: grab;
+}
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 24%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.swiper {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#page8 {
+    height: 100vh;
+    width: 100%;
+    padding: 0 2.5vw;
+    background-color: white;
+    color: black;
+}
+
+#page8 svg {
+    background-color: rgba(0, 0, 0, 0.253);
+    height: 1.5px;
+}
+
+#page8 #text1 {
+    padding: 5.5vw 0;
+}
+
+#page8 div {
+    padding: 1vw 0 0vw 0;
+}
+
+#page8 #text1 h3 {
+    font-size: 4vw;
+    font-weight: 200;
+    letter-spacing: -1px;
+}
+
+#page8 #text2 {
+    display: flex;
+    justify-content: space-between;
+}
+
+#page8 #text2 h4 {
+    font-size: 1.28vw;
+    font-weight: 100;
+}
+
+#page8 #text2 .para {
+    height: 10vw;
+    width: 21.5vw;
+    line-height: 1.25;
+    margin-right: 25.2vw;
+}
+
+#page8 #text2 .para1 {
+    height: 5vw;
+    width: 15vw;
+}
+
+#page8 #text2 .para1 p {
+    overflow: hidden;
+}
+
+#page8 #text2 .para p {
+    overflow: hidden;
+}
+
+#page8 #text2 span {
+    display: inline-block;
+}
+
+#page9 {
+    position: relative;
+    height: 110vh;
+    width: 100%;
+    overflow: hidden;
+}
+
+#page9 video {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+#page9 .transparent {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    height: 80vh;
+    width: 60vw;
+    background-color: transparent;
+    transform: translate(-50%, -50%) scale(1);
+    z-index: 2;
+    overflow: hidden;
+    box-shadow: 0 0 0 9999px rgb(255, 255, 255);
+    pointer-events: none;
+}
+
+#page10 {
+    height: 98vh;
+    width: 100%;
+    background-color: white;
+    color: black;
+    padding: 0 2.5vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#page10 div{
+    height: 12vh;
+    overflow: hidden;
+    text-align: center;
+}
+
+#page10 h4 {
+    font-size: 5vw;
+    font-weight: 100;
+    letter-spacing: -3px;
+}
+#page10 span{
+    display: inline-block;
+} 
+
+footer {
+    height: 100vh;
+    width: 100%;
+    background-color: #000;
+    color: white;
+    /* padding: 2vw 2.5vw; */
+}
+
+footer svg {
+    padding: 0.4vw 0vw;
+    margin-top: 7vw;
+}
+
+.footer-content {
+    max-width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5vw;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 4vw;
+}
+
+.footer-left {
+    flex: 1;
+    min-width: 280px;
+    line-height: 1;
+}
+
+.footer-left h2 {
+    font-size: 3vw;
+    font-weight: 500;
+    margin: 1vw 0;
+    letter-spacing: -1px;
+    margin-bottom: 3vw;
+}
+
+.footer-left p {
+    font-size: 1vw;
+    margin-bottom: 3vw;
+    width: 10vw;
+}
+
+.footer-left a {
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.newsletter label {
+    font-size: 1vw;
+    display: block;
+    margin-bottom: 0.5vw;
+}
+
+.newsletter-input {
+    display: flex;
+    border-bottom: 1px solid rgb(255, 255, 255);
+    width: fit-content;
+}
+
+.newsletter-input input {
+    background: transparent;
+    border: none;
+    color: white;
+    padding: 0.5vw 0;
+    width: 25vw;
+    outline: none;
+}
+
+.newsletter-input button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.2vw;
+    cursor: pointer;
+}
+
+.footer-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 2vw;
+    min-width: 280px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 10vw;
+    line-height: 1;
+    margin-top: 2vw;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 0.5vw;
+    margin-right: 1.5vw;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 1vw;
+}
+
+.footer-meta {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 3vw;
+    font-size: 1vw;
+    opacity: 0.7;
+    color: white;
+}
+
+.footer-meta-left,
+.footer-meta-right {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5vw;
+}
+
+.footer-meta-right {
+    text-align: right;
+}
+
+.footer-meta-right p {
+    margin-right: 1.5vw;
+}
+
+.footer-meta p {
+    line-height: 0.6vw;
+}
+
+.footer-meta a {
+    text-decoration: none;
+    color: white;
+}
+
+.footer-logo {
+    width: 100%;
+    overflow: hidden;
+}
+
+#loader{
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100%;
+    background-color: white;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: rejouice-light;
+    gap: 0.5vw;
+}
+#loader h3{
+    font-size: 1.5vw;
+    font-weight: 600;
+}
